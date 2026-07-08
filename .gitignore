@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.joblib
+data/
+*.egg-info/
+.venv/
+venv/
+checkpoints/
+.DS_Store
+.claude/
+st-cache/
